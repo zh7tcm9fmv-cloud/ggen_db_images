@@ -1,0 +1,3012 @@
+{
+  "purpose": "UR+SSR+SR+R+N IngameKoma + referenced FX for /mls Simulator",
+  "rarities": [
+    "UR",
+    "SSR",
+    "SR",
+    "R",
+    "N"
+  ],
+  "cdn_folder": "images/Master League/Simulator",
+  "unity": "2022.3.61f1",
+  "source_ab": "C:\\Users\\Mikew0911\\Desktop\\Texture2D\\12.22\\SD Gundam G Generation ETERNAL_GL\\assetbundle",
+  "units": {
+    "g0000u00000": {
+      "unit_ids": [],
+      "bundles": [
+        "g0000u00000_standby",
+        "g0000u00000_motion"
+      ],
+      "sprite_files": 8,
+      "strips": {
+        "g0000u00000_back": 1,
+        "g0000u00000_front": 1,
+        "g0000u00000_left": 1,
+        "g0000u00000_right": 1,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0000u00000_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0090w00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g0090w00200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0090w00400": {
+      "unit_ids": [],
+      "bundles": [
+        "g0090w00400_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0090w00500": {
+      "unit_ids": [],
+      "bundles": [
+        "g0090w00500_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0090w00600": {
+      "unit_ids": [],
+      "bundles": [
+        "g0090w00600_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0130u01300": {
+      "unit_ids": [],
+      "bundles": [
+        "g0130u01300_standby",
+        "g0130u01300_motion"
+      ],
+      "sprite_files": 8,
+      "strips": {
+        "front_01": 1,
+        "front_02": 1,
+        "front_03": 1,
+        "front_04": 1,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0130u01300_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0002_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0130u01600": {
+      "unit_ids": [],
+      "bundles": [
+        "g0130u01600_standby",
+        "g0130u01600_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0130u01600_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0002_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0210u00300": {
+      "unit_ids": [],
+      "bundles": [
+        "g0210u00300_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": []
+    },
+    "g0220w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g0220w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0019_01_vernier"
+      ]
+    },
+    "g0240u01000": {
+      "unit_ids": [],
+      "bundles": [
+        "g0240u01000_standby",
+        "g0240u01000_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0240u01000_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0002_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u00100_standby",
+        "g0290u00100_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u00100_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u00300": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u00300_standby",
+        "g0290u00300_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u00300_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u00500": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u00500_standby",
+        "g0290u00500_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u00500_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u00750": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u00750_standby",
+        "g0290u00750_motion",
+        "g0290u00750_et01"
+      ],
+      "sprite_files": 150,
+      "strips": {
+        "et01_left": 31,
+        "et01_right": 31,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1,
+        "weapon1_back": 6,
+        "weapon1_front": 6,
+        "weapon1_left": 6,
+        "weapon1_right": 6,
+        "weapon2_back": 5,
+        "weapon2_front": 5,
+        "weapon2_left": 5,
+        "weapon2_right": 5,
+        "weapon3_back": 4,
+        "weapon3_front": 4,
+        "weapon3_left": 4,
+        "weapon3_right": 4,
+        "weapon4_back": 6,
+        "weapon4_front": 6,
+        "weapon4_left": 6,
+        "weapon4_right": 6
+      },
+      "meta": [
+        "g0290u00750_et01 #27.json",
+        "g0290u00750_et01.json",
+        "g0290u00750_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpa_1000_000_bullet_todesritter",
+        "ef_mpa_1000_000_energy_todesritter",
+        "ef_mpa_1000_000_incom_todesritter",
+        "ef_mpa_1000_000_multiplemissile_todesritter",
+        "ef_mpa_1000_000_null",
+        "ef_mpa_1000_000_slash_todesritter",
+        "ef_mpa_1000_000_spinslash_todesritter",
+        "ef_mpa_1000_000_stab_todesritter_ex1",
+        "ef_mpa_1000_000_stab_todesritter_ex2",
+        "ef_mpa_1000_000_stab_todesritter_ex3",
+        "ef_mpa_1000_000_textaura_todesritter",
+        "ef_mpa_1000_000_trailvernier_todesritter",
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u00900": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u00900_standby",
+        "g0290u00900_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u00900_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u01000": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u01000_standby",
+        "g0290u01000_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u01000_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u01100": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u01100_standby",
+        "g0290u01100_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u01100_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u01300": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u01300_standby",
+        "g0290u01300_motion",
+        "g0290u01300_map01"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u01300_map01.json",
+        "g0290u01300_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u01500": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u01500_standby",
+        "g0290u01500_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u01500_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u01600": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u01600_standby",
+        "g0290u01600_motion",
+        "g0290u01600_map01"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u01600_map01.json",
+        "g0290u01600_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u01700": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u01700_standby",
+        "g0290u01700_motion",
+        "g0290u01700_map01"
+      ],
+      "sprite_files": 24,
+      "strips": {
+        "map01_back": 2,
+        "map01_front": 2,
+        "map01_left": 2,
+        "map01_right": 2,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u01700_map01.json",
+        "g0290u01700_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u02000": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u02000_standby",
+        "g0290u02000_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u02000_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u02200": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u02200_standby",
+        "g0290u02200_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u02200_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u02350": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u02350_standby",
+        "g0290u02350_motion",
+        "g0290u02350_et01",
+        "g0290u02350_map01"
+      ],
+      "sprite_files": 136,
+      "strips": {
+        "et01_left": 20,
+        "et01_right": 20,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1,
+        "weapon1_back": 4,
+        "weapon1_front": 4,
+        "weapon1_left": 4,
+        "weapon1_right": 4,
+        "weapon2_back": 4,
+        "weapon2_front": 4,
+        "weapon2_left": 4,
+        "weapon2_right": 4,
+        "weapon3_back": 3,
+        "weapon3_front": 3,
+        "weapon3_left": 3,
+        "weapon3_right": 3,
+        "weapon4_back": 12,
+        "weapon4_front": 12,
+        "weapon4_left": 12,
+        "weapon4_right": 12
+      },
+      "meta": [
+        "g0290u02350_et01.json",
+        "g0290u02350_map01.json",
+        "g0290u02350_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpa_1000_000_beamsaber_quinmantha_ar_ex1",
+        "ef_mpa_1000_000_beamsaber_quinmantha_ar_ex2",
+        "ef_mpa_1000_000_beamsaber_quinmantha_ar_ex3",
+        "ef_mpa_1000_000_beamsaber_quinmantha_ar_ex4",
+        "ef_mpa_1000_000_beamsaberpose_quinmantha_ar",
+        "ef_mpa_1000_000_finishbeamslash_quinmantha_ar",
+        "ef_mpa_1000_000_funnel_quinmantha_ar",
+        "ef_mpa_1000_000_null",
+        "ef_mpa_1000_000_trailvernier_quinmantha_ar",
+        "ef_mpa_1000_000_twinbeambuster_quinmantha_ar",
+        "ef_mpa_1000_000_twinbeamrifle_quinmantha_ar",
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u02400": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u02400_standby",
+        "g0290u02400_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u02400_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u02500": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u02500_standby",
+        "g0290u02500_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u02500_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u02600": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u02600_standby",
+        "g0290u02600_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u02600_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290u02700": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290u02700_standby",
+        "g0290u02700_motion",
+        "g0290u02700_map01"
+      ],
+      "sprite_files": 36,
+      "strips": {
+        "map01_back": 2,
+        "map01_front": 2,
+        "map01_left": 2,
+        "map01_right": 2,
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0290u02700_map01.json",
+        "g0290u02700_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g0290w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0310u02000": {
+      "unit_ids": [],
+      "bundles": [
+        "g0310u02000_standby",
+        "g0310u02000_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0310u02000_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0310u03600": {
+      "unit_ids": [],
+      "bundles": [
+        "g0310u03600_standby",
+        "g0310u03600_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0310u03600_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0550u00400": {
+      "unit_ids": [],
+      "bundles": [
+        "g0550u00400_standby",
+        "g0550u00400_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0550u00400_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0600u02400": {
+      "unit_ids": [],
+      "bundles": [
+        "g0600u02400_standby",
+        "g0600u02400_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g0600u02400_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0800u00190": {
+      "unit_ids": [],
+      "bundles": [
+        "g0800u00190_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0800u04900": {
+      "unit_ids": [],
+      "bundles": [
+        "g0800u04900_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier"
+      ]
+    },
+    "g0950u00190": {
+      "unit_ids": [],
+      "bundles": [
+        "g0950u00190_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1100u00190": {
+      "unit_ids": [],
+      "bundles": [
+        "g1100u00190_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1100w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g1100w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1100w00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g1100w00200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1140u00400": {
+      "unit_ids": [],
+      "bundles": [
+        "g1140u00400_standby",
+        "g1140u00400_motion",
+        "g1140u00400_map01"
+      ],
+      "sprite_files": 76,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1,
+        "weapon1_back": 7,
+        "weapon1_front": 7,
+        "weapon1_left": 7,
+        "weapon1_right": 7,
+        "weapon2_back": 4,
+        "weapon2_front": 4,
+        "weapon2_left": 4,
+        "weapon2_right": 4,
+        "weapon3_back": 7,
+        "weapon3_front": 7,
+        "weapon3_left": 7,
+        "weapon3_right": 7
+      },
+      "meta": [
+        "g1140u00400_map01.json",
+        "g1140u00400_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u01490": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u01490_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u05400": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u05400_standby",
+        "g1250u05400_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "motion3_back": 3,
+        "motion3_front": 3,
+        "motion3_left": 3,
+        "motion3_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1250u05400_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u05600": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u05600_standby",
+        "g1250u05600_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1250u05600_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u05700": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u05700_standby",
+        "g1250u05700_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1250u05700_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u05800": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u05800_standby",
+        "g1250u05800_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1250u05800_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u05900": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u05900_standby",
+        "g1250u05900_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1250u05900_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u06100": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u06100_standby",
+        "g1250u06100_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1250u06100_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u06200": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u06200_standby",
+        "g1250u06200_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1250u06200_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u06300": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u06300_standby",
+        "g1250u06300_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1250u06300_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u06400": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u06400_standby",
+        "g1250u06400_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1250u06400_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1250u06500": {
+      "unit_ids": [],
+      "bundles": [
+        "g1250u06500_standby",
+        "g1250u06500_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1250u06500_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1440u00590": {
+      "unit_ids": [],
+      "bundles": [
+        "g1440u00590_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1500u00800": {
+      "unit_ids": [],
+      "bundles": [
+        "g1500u00800_standby",
+        "g1500u00800_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1500u00800_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1500u01100": {
+      "unit_ids": [],
+      "bundles": [
+        "g1500u01100_standby",
+        "g1500u01100_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g1500u01100_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1620u00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g1620u00200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1620u01700": {
+      "unit_ids": [],
+      "bundles": [
+        "g1620u01700_standby",
+        "g1620u01700_motion",
+        "g1620u01700_map01",
+        "g1620u01700_map02"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "standby_back": 4,
+        "standby_front": 4,
+        "standby_left": 4,
+        "standby_right": 4
+      },
+      "meta": [
+        "g1620u01700_map01.json",
+        "g1620u01700_map02.json",
+        "g1620u01700_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1620u01800": {
+      "unit_ids": [],
+      "bundles": [
+        "g1620u01800_standby",
+        "g1620u01800_motion",
+        "g1620u01800_map01"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "standby_back": 4,
+        "standby_front": 4,
+        "standby_left": 4,
+        "standby_right": 4
+      },
+      "meta": [
+        "g1620u01800_map01.json",
+        "g1620u01800_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1620w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g1620w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1620w00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g1620w00200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1750w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g1750w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1750w00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g1750w00200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1750w00300": {
+      "unit_ids": [],
+      "bundles": [
+        "g1750w00300_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1750w00400": {
+      "unit_ids": [],
+      "bundles": [
+        "g1750w00400_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0030_01_vernier"
+      ]
+    },
+    "g1750w00500": {
+      "unit_ids": [],
+      "bundles": [
+        "g1750w00500_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1750w00600": {
+      "unit_ids": [],
+      "bundles": [
+        "g1750w00600_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0030_01_vernier"
+      ]
+    },
+    "g1750w00700": {
+      "unit_ids": [],
+      "bundles": [
+        "g1750w00700_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1750w00800": {
+      "unit_ids": [],
+      "bundles": [
+        "g1750w00800_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1750w00900": {
+      "unit_ids": [],
+      "bundles": [
+        "g1750w00900_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1750w01000": {
+      "unit_ids": [],
+      "bundles": [
+        "g1750w01000_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g2000u04600": {
+      "unit_ids": [],
+      "bundles": [
+        "g2000u04600_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g2170w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g2170w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g2300w00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g2300w00200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g2300w00300": {
+      "unit_ids": [],
+      "bundles": [
+        "g2300w00300_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g2300w01000": {
+      "unit_ids": [],
+      "bundles": [
+        "g2300w01000_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g2300w01100": {
+      "unit_ids": [],
+      "bundles": [
+        "g2300w01100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3000u03700": {
+      "unit_ids": [],
+      "bundles": [
+        "g3000u03700_standby",
+        "g3000u03700_motion"
+      ],
+      "sprite_files": 8,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_front_01": 1,
+        "standby_front_02": 1,
+        "standby_front_03": 1,
+        "standby_front_04": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g3000u03700_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0002_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3000u03800": {
+      "unit_ids": [],
+      "bundles": [
+        "g3000u03800_standby",
+        "g3000u03800_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g3000u03800_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0019_01_vernier"
+      ]
+    },
+    "g3050u01200": {
+      "unit_ids": [],
+      "bundles": [
+        "g3050u01200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3050u01300": {
+      "unit_ids": [],
+      "bundles": [
+        "g3050u01300_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3050u01400": {
+      "unit_ids": [],
+      "bundles": [
+        "g3050u01400_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": []
+    },
+    "g3050u01500": {
+      "unit_ids": [],
+      "bundles": [
+        "g3050u01500_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3050w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g3050w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3050w00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g3050w00200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3300u04000": {
+      "unit_ids": [],
+      "bundles": [
+        "g3300u04000_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3300u05000": {
+      "unit_ids": [],
+      "bundles": [
+        "g3300u05000_standby",
+        "g3300u05000_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g3300u05000_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3300w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g3300w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3300w00600": {
+      "unit_ids": [],
+      "bundles": [
+        "g3300w00600_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3300w00700": {
+      "unit_ids": [],
+      "bundles": [
+        "g3300w00700_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3300w00800": {
+      "unit_ids": [],
+      "bundles": [
+        "g3300w00800_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3400u00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g3400u00200_standby",
+        "g3400u00200_motion",
+        "g3400u00200_map01"
+      ],
+      "sprite_files": 44,
+      "strips": {
+        "map01_back": 4,
+        "map01_front": 4,
+        "map01_left": 4,
+        "map01_right": 4,
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g3400u00200_map01.json",
+        "g3400u00200_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3700u06000": {
+      "unit_ids": [],
+      "bundles": [
+        "g3700u06000_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0001_01_vernier",
+        "ef_mpv_0006_01_vernier"
+      ]
+    },
+    "g3700u11900": {
+      "unit_ids": [],
+      "bundles": [
+        "g3700u11900_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0024_01_vernier"
+      ]
+    },
+    "g3700u12000": {
+      "unit_ids": [],
+      "bundles": [
+        "g3700u12000_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0024_01_vernier"
+      ]
+    },
+    "g3700u12100": {
+      "unit_ids": [],
+      "bundles": [
+        "g3700u12100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0024_01_vernier"
+      ]
+    },
+    "g3700w01000": {
+      "unit_ids": [],
+      "bundles": [
+        "g3700w01000_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3700w01100": {
+      "unit_ids": [],
+      "bundles": [
+        "g3700w01100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g3700w01200": {
+      "unit_ids": [],
+      "bundles": [
+        "g3700w01200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4000u07000": {
+      "unit_ids": [],
+      "bundles": [
+        "g4000u07000_standby",
+        "g4000u07000_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g4000u07000_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4000u07100": {
+      "unit_ids": [],
+      "bundles": [
+        "g4000u07100_standby",
+        "g4000u07100_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g4000u07100_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4000w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g4000w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4000w00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g4000w00200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4000w00500": {
+      "unit_ids": [],
+      "bundles": [
+        "g4000w00500_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0011_01_vernier"
+      ]
+    },
+    "g4300u04500": {
+      "unit_ids": [],
+      "bundles": [
+        "g4300u04500_standby",
+        "g4300u04500_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g4300u04500_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0022_01_vernier"
+      ]
+    },
+    "g4300u07400": {
+      "unit_ids": [],
+      "bundles": [
+        "g4300u07400_standby",
+        "g4300u07400_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g4300u07400_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0015_01_vernier"
+      ]
+    },
+    "g4300u07500": {
+      "unit_ids": [],
+      "bundles": [
+        "g4300u07500_standby",
+        "g4300u07500_motion",
+        "g4300u07500_map01"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g4300u07500_map01.json",
+        "g4300u07500_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0015_01_vernier"
+      ]
+    },
+    "g4300w00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g4300w00200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4300w01000": {
+      "unit_ids": [],
+      "bundles": [
+        "g4300w01000_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4300w01100": {
+      "unit_ids": [],
+      "bundles": [
+        "g4300w01100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4300w01400": {
+      "unit_ids": [],
+      "bundles": [
+        "g4300w01400_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4300w01500": {
+      "unit_ids": [],
+      "bundles": [
+        "g4300w01500_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4310w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g4310w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4310w00200": {
+      "unit_ids": [],
+      "bundles": [
+        "g4310w00200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g4310w00300": {
+      "unit_ids": [],
+      "bundles": [
+        "g4310w00300_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g5010u02900": {
+      "unit_ids": [],
+      "bundles": [
+        "g5010u02900_standby",
+        "g5010u02900_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g5010u02900_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0016_01_vernier"
+      ]
+    },
+    "g5010u03100": {
+      "unit_ids": [],
+      "bundles": [
+        "g5010u03100_standby",
+        "g5010u03100_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g5010u03100_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0016_01_vernier"
+      ]
+    },
+    "g5010u03200": {
+      "unit_ids": [],
+      "bundles": [
+        "g5010u03200_standby",
+        "g5010u03200_motion"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g5010u03200_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0016_01_vernier"
+      ]
+    },
+    "g5010u04000": {
+      "unit_ids": [],
+      "bundles": [
+        "g5010u04000_standby",
+        "g5010u04000_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g5010u04000_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0016_01_vernier"
+      ]
+    },
+    "g5010u04300": {
+      "unit_ids": [],
+      "bundles": [
+        "g5010u04300_standby",
+        "g5010u04300_motion"
+      ],
+      "sprite_files": 28,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "motion3_back": 3,
+        "motion3_front": 3,
+        "motion3_left": 3,
+        "motion3_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g5010u04300_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g5010w00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g5010w00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g7050u01600": {
+      "unit_ids": [],
+      "bundles": [
+        "g7050u01600_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0018_01_vernier"
+      ]
+    },
+    "g7050u01700": {
+      "unit_ids": [],
+      "bundles": [
+        "g7050u01700_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0018_01_vernier"
+      ]
+    },
+    "g7050u01800": {
+      "unit_ids": [],
+      "bundles": [
+        "g7050u01800_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0018_01_vernier"
+      ]
+    },
+    "g7050u01900": {
+      "unit_ids": [],
+      "bundles": [
+        "g7050u01900_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0024_01_vernier"
+      ]
+    },
+    "g7050u02300": {
+      "unit_ids": [],
+      "bundles": [
+        "g7050u02300_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0018_01_vernier"
+      ]
+    },
+    "g7050u03300": {
+      "unit_ids": [],
+      "bundles": [
+        "g7050u03300_standby",
+        "g7050u03300_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g7050u03300_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0018_01_vernier"
+      ]
+    },
+    "g7050u03400": {
+      "unit_ids": [],
+      "bundles": [
+        "g7050u03400_standby",
+        "g7050u03400_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion1_back": 3,
+        "motion1_front": 3,
+        "motion1_left": 3,
+        "motion1_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g7050u03400_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0018_01_vernier"
+      ]
+    },
+    "g7050u03500": {
+      "unit_ids": [],
+      "bundles": [
+        "g7050u03500_standby",
+        "g7050u03500_motion"
+      ],
+      "sprite_files": 16,
+      "strips": {
+        "motion2_back": 3,
+        "motion2_front": 3,
+        "motion2_left": 3,
+        "motion2_right": 3,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [
+        "g7050u03500_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0018_01_vernier"
+      ]
+    },
+    "g8500u05000": {
+      "unit_ids": [],
+      "bundles": [
+        "g8500u05000_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g8500u05100": {
+      "unit_ids": [],
+      "bundles": [
+        "g8500u05100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g8500u05200": {
+      "unit_ids": [],
+      "bundles": [
+        "g8500u05200_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g9990u00100": {
+      "unit_ids": [],
+      "bundles": [
+        "g9990u00100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0005_01_vernier",
+        "ef_mpv_0024_01_vernier"
+      ]
+    }
+  },
+  "fx_bundles": [
+    "ef_mpd_1000_000_beamsaber_quinmantha_ar_ex1",
+    "ef_mpa_1000_000_beamsaber_quinmantha_ar_ex1",
+    "ef_mpa_1000_000_beamsaber_quinmantha_ar_ex2",
+    "ef_mpd_1000_000_beamsaber_quinmantha_ar_ex2",
+    "ef_mpd_1000_000_beamsaber_quinmantha_ar_ex3",
+    "ef_mpa_1000_000_beamsaber_quinmantha_ar_ex3",
+    "ef_mpd_1000_000_beamsaber_quinmantha_ar_ex4",
+    "ef_mpa_1000_000_beamsaber_quinmantha_ar_ex4",
+    "ef_mpa_1000_000_beamsaberpose_quinmantha_ar",
+    "ef_mpa_1000_000_bullet_todesritter",
+    "ef_mpa_1000_000_energy_todesritter",
+    "ef_mpd_1000_000_finishbeamslash_quinmantha_ar",
+    "ef_mpa_1000_000_finishbeamslash_quinmantha_ar",
+    "ef_mpa_1000_000_funnel_quinmantha_ar",
+    "ef_mpa_1000_000_incom_todesritter",
+    "ef_mpd_1000_000_multiplemissile_todesritter",
+    "ef_mpa_1000_000_multiplemissile_todesritter",
+    "ef_mpa_1000_000_null",
+    "ef_mpd_1000_000_null",
+    "ef_mpd_1000_000_slash_todesritter",
+    "ef_mpa_1000_000_slash_todesritter",
+    "ef_mpd_1000_000_spinslash_todesritter",
+    "ef_mpa_1000_000_spinslash_todesritter",
+    "ef_mpa_1000_000_stab_todesritter_ex1",
+    "ef_mpd_1000_000_stab_todesritter_ex1",
+    "ef_mpd_1000_000_stab_todesritter_ex2",
+    "ef_mpa_1000_000_stab_todesritter_ex2",
+    "ef_mpd_1000_000_stab_todesritter_ex3",
+    "ef_mpa_1000_000_stab_todesritter_ex3",
+    "ef_mpa_1000_000_textaura_todesritter",
+    "ef_mpa_1000_000_trailvernier_quinmantha_ar",
+    "ef_mpa_1000_000_trailvernier_todesritter",
+    "ef_mpa_1000_000_twinbeambuster_quinmantha_ar",
+    "ef_mpd_1000_000_twinbeambuster_quinmantha_ar",
+    "ef_mpd_1000_000_twinbeamrifle_quinmantha_ar",
+    "ef_mpa_1000_000_twinbeamrifle_quinmantha_ar",
+    "ef_mpv_0001_01_vernier",
+    "ef_mpv_0002_01_vernier",
+    "ef_mpv_0003_01_vernier",
+    "ef_mpv_0004_01_vernier",
+    "ef_mpv_0005_01_vernier",
+    "ef_mpv_0006_01_vernier",
+    "ef_mpv_0011_01_vernier",
+    "ef_mpv_0015_01_vernier",
+    "ef_mpv_0016_01_vernier",
+    "ef_mpv_0018_01_vernier",
+    "ef_mpv_0019_01_vernier",
+    "ef_mpv_0022_01_vernier",
+    "ef_mpv_0024_01_vernier",
+    "ef_mpv_0030_01_vernier"
+  ],
+  "stats": {
+    "koma_ok": 1545,
+    "koma_skipped_resume": 1414,
+    "koma_total": 1552,
+    "fail": [
+      {
+        "koma_id": "g0800w00900",
+        "reason": "no_ingame_koma_bundles",
+        "found": [
+          "thum_g0800w00900",
+          "ub_g0800w00900"
+        ]
+      },
+      {
+        "koma_id": "g0800w01000",
+        "reason": "no_ingame_koma_bundles",
+        "found": [
+          "thum_g0800w01000",
+          "ub_g0800w01000"
+        ]
+      },
+      {
+        "koma_id": "g0800w01100",
+        "reason": "no_ingame_koma_bundles",
+        "found": [
+          "thum_g0800w01100",
+          "ub_g0800w01100"
+        ]
+      },
+      {
+        "koma_id": "g2000w00200",
+        "reason": "no_bundles"
+      },
+      {
+        "koma_id": "g2100w00600",
+        "reason": "no_bundles"
+      },
+      {
+        "koma_id": "g2300w00800",
+        "reason": "no_ingame_koma_bundles",
+        "found": [
+          "thum_g2300w00800",
+          "ub_g2300w00800"
+        ]
+      },
+      {
+        "koma_id": "g4300w00900",
+        "reason": "no_bundles"
+      }
+    ],
+    "fx_files_copied": 388,
+    "elapsed_sec": 361.8
+  }
+}

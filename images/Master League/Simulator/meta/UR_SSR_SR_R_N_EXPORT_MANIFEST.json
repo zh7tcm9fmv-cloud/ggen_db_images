@@ -11,6 +11,25 @@
   "unity": "2022.3.61f1",
   "source_ab": "C:\\Users\\Mikew0911\\Desktop\\Texture2D\\12.22\\SD Gundam G Generation ETERNAL_GL\\assetbundle",
   "units": {
+    "g0010w01100": {
+      "unit_ids": [
+        "2001001100"
+      ],
+      "bundles": [
+        "g0010w01100_standby"
+      ],
+      "sprite_files": 4,
+      "strips": {
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1
+      },
+      "meta": [],
+      "fx_refs": [
+        "ef_mpv_0004_01_vernier"
+      ]
+    },
     "g0090u00400": {
       "unit_ids": [
         "1009000400",
@@ -43,39 +62,78 @@
         "ef_mpv_0005_01_vernier"
       ]
     },
-    "g0800u02600": {
+    "g0800u02700": {
       "unit_ids": [
-        "1080002600"
+        "1080002700",
+        "1080002760",
+        "1080002770"
       ],
       "bundles": [
-        "g0800u02600_standby",
-        "g0800u02600_motion",
-        "g0800u02600_map01"
+        "g0800u02700_standby",
+        "g0800u02700_motion",
+        "g0800u02700_map01"
       ],
-      "sprite_files": 40,
+      "sprite_files": 4,
       "strips": {
-        "map_back": 3,
-        "map_front": 3,
-        "map_left": 3,
-        "map_right": 3,
-        "motion1_back": 3,
-        "motion1_front": 3,
-        "motion1_left": 3,
-        "motion1_right": 3,
-        "motion2_back": 3,
-        "motion2_front": 3,
-        "motion2_left": 3,
-        "motion2_right": 3,
         "standby_back": 1,
         "standby_front": 1,
         "standby_left": 1,
         "standby_right": 1
       },
       "meta": [
-        "g0800u02600_map01.json",
-        "g0800u02600_motion.json"
+        "g0800u02700_map01.json",
+        "g0800u02700_motion.json"
       ],
       "fx_refs": [
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g1000u00150": {
+      "unit_ids": [
+        "1100000150"
+      ],
+      "bundles": [
+        "g1000u00150_standby",
+        "g1000u00150_motion",
+        "g1000u00150_et01",
+        "g1000u00150_map01"
+      ],
+      "sprite_files": 84,
+      "strips": {
+        "et01_left": 16,
+        "et01_right": 16,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1,
+        "weapon1_back": 4,
+        "weapon1_front": 4,
+        "weapon1_left": 4,
+        "weapon1_right": 4,
+        "weapon2_back": 4,
+        "weapon2_front": 4,
+        "weapon2_left": 4,
+        "weapon2_right": 4,
+        "weapon3_back": 4,
+        "weapon3_front": 4,
+        "weapon3_left": 4,
+        "weapon3_right": 4
+      },
+      "meta": [
+        "g1000u00150_et01.json",
+        "g1000u00150_map01.json",
+        "g1000u00150_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpa_1000_000_aura_overon",
+        "ef_mpa_1000_000_aurahit_overon",
+        "ef_mpa_1000_000_beambigsaber_overon",
+        "ef_mpa_1000_000_beambuster_overon",
+        "ef_mpa_1000_000_beamrifle_overon",
+        "ef_mpa_1000_000_dobblecrossslash_overon",
+        "ef_mpa_1000_000_null",
+        "ef_mpa_1000_000_spark_overon",
         "ef_mpv_0003_01_vernier",
         "ef_mpv_0005_01_vernier"
       ]
@@ -115,47 +173,99 @@
         "ef_mpv_0005_01_vernier"
       ]
     },
-    "g0290u00700": {
-      "unit_ids": [],
-      "bundles": [
-        "g0290u00700_standby",
-        "g0290u00700_motion"
+    "g3300u05200": {
+      "unit_ids": [
+        "1330005200"
       ],
-      "sprite_files": 88,
+      "bundles": [
+        "g3300u05200_standby",
+        "g3300u05200_motion",
+        "g3300u05200_map01"
+      ],
+      "sprite_files": 60,
       "strips": {
         "standby_back": 1,
         "standby_front": 1,
         "standby_left": 1,
         "standby_right": 1,
-        "weapon1_back": 6,
-        "weapon1_front": 6,
-        "weapon1_left": 6,
-        "weapon1_right": 6,
+        "weapon1_back": 3,
+        "weapon1_front": 3,
+        "weapon1_left": 3,
+        "weapon1_right": 3,
         "weapon2_back": 5,
         "weapon2_front": 5,
         "weapon2_left": 5,
         "weapon2_right": 5,
-        "weapon3_back": 4,
-        "weapon3_front": 4,
-        "weapon3_left": 4,
-        "weapon3_right": 4,
-        "weapon4_back": 6,
-        "weapon4_front": 6,
-        "weapon4_left": 6,
-        "weapon4_right": 6
+        "weapon3_back": 6,
+        "weapon3_front": 6,
+        "weapon3_left": 6,
+        "weapon3_right": 6
       },
       "meta": [
-        "g0290u00700_motion.json"
+        "g3300u05200_map01.json",
+        "g3300u05200_motion.json"
       ],
       "fx_refs": [
         "ef_mpv_0003_01_vernier",
         "ef_mpv_0005_01_vernier"
       ]
     },
-    "g0290u00800": {
+    "g3300u05250": {
+      "unit_ids": [
+        "1330005250"
+      ],
+      "bundles": [
+        "g3300u05250_standby",
+        "g3300u05250_motion",
+        "g3300u05250_et01",
+        "g3300u05250_map01"
+      ],
+      "sprite_files": 142,
+      "strips": {
+        "et01_left": 33,
+        "et01_right": 33,
+        "standby_back": 1,
+        "standby_front": 1,
+        "standby_left": 1,
+        "standby_right": 1,
+        "weapon1_back": 7,
+        "weapon1_front": 7,
+        "weapon1_left": 7,
+        "weapon1_right": 7,
+        "weapon2_back": 5,
+        "weapon2_front": 5,
+        "weapon2_left": 5,
+        "weapon2_right": 5,
+        "weapon3_back": 6,
+        "weapon3_front": 6,
+        "weapon3_left": 6,
+        "weapon3_right": 6
+      },
+      "meta": [
+        "g3300u05250_et01.json",
+        "g3300u05250_map01.json",
+        "g3300u05250_motion.json"
+      ],
+      "fx_refs": [
+        "ef_mpa_1000_000_beambigsaber_legend",
+        "ef_mpa_1000_000_beamrifle_legend",
+        "ef_mpa_1000_000_finishbeam_legend",
+        "ef_mpa_1000_000_funnel01_legend",
+        "ef_mpa_1000_000_funnel02_legend",
+        "ef_mpa_1000_000_funnel02hit_legend",
+        "ef_mpa_1000_000_null",
+        "ef_mpa_1000_000_slash_legend_ex1",
+        "ef_mpa_1000_000_slash_legend_ex2",
+        "ef_mpa_1000_000_slash_legend_ex3",
+        "ef_mpa_1000_000_slash_legend_ex4",
+        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0005_01_vernier"
+      ]
+    },
+    "g0290w00100": {
       "unit_ids": [],
       "bundles": [
-        "g0290u00800_standby"
+        "g0290w00100_standby"
       ],
       "sprite_files": 4,
       "strips": {
@@ -166,143 +276,51 @@
       },
       "meta": [],
       "fx_refs": [
-        "ef_mpv_0003_01_vernier",
-        "ef_mpv_0005_01_vernier"
-      ]
-    },
-    "g0290u01200": {
-      "unit_ids": [],
-      "bundles": [
-        "g0290u01200_standby",
-        "g0290u01200_motion"
-      ],
-      "sprite_files": 27,
-      "strips": {
-        "motion1_back": 3,
-        "motion1_front": 2,
-        "motion1_left": 3,
-        "motion1_right": 3,
-        "motion2_back": 3,
-        "motion2_front": 3,
-        "motion2_left": 3,
-        "motion2_right": 3,
-        "standby_back": 1,
-        "standby_front": 1,
-        "standby_left": 1,
-        "standby_right": 1
-      },
-      "meta": [
-        "g0290u01200_motion.json"
-      ],
-      "fx_refs": [
-        "ef_mpv_0003_01_vernier",
-        "ef_mpv_0005_01_vernier"
-      ]
-    },
-    "g0290u01800": {
-      "unit_ids": [],
-      "bundles": [
-        "g0290u01800_standby",
-        "g0290u01800_motion",
-        "g0290u01800_map01"
-      ],
-      "sprite_files": 36,
-      "strips": {
-        "map01_back": 2,
-        "map01_front": 2,
-        "map01_left": 2,
-        "map01_right": 2,
-        "motion1_back": 3,
-        "motion1_front": 3,
-        "motion1_left": 3,
-        "motion1_right": 3,
-        "motion2_back": 3,
-        "motion2_front": 3,
-        "motion2_left": 3,
-        "motion2_right": 3,
-        "standby_back": 1,
-        "standby_front": 1,
-        "standby_left": 1,
-        "standby_right": 1
-      },
-      "meta": [
-        "g0290u01800_map01.json",
-        "g0290u01800_motion.json"
-      ],
-      "fx_refs": [
-        "ef_mpv_0003_01_vernier",
-        "ef_mpv_0005_01_vernier"
-      ]
-    },
-    "g0290u01900": {
-      "unit_ids": [],
-      "bundles": [
-        "g0290u01900_standby",
-        "g0290u01900_motion"
-      ],
-      "sprite_files": 4,
-      "strips": {
-        "standby_back": 1,
-        "standby_front": 1,
-        "standby_left": 1,
-        "standby_right": 1
-      },
-      "meta": [
-        "g0290u01900_motion.json"
-      ],
-      "fx_refs": [
-        "ef_mpv_0003_01_vernier",
-        "ef_mpv_0005_01_vernier"
-      ]
-    },
-    "g0290u02300": {
-      "unit_ids": [],
-      "bundles": [
-        "g0290u02300_standby",
-        "g0290u02300_motion",
-        "g0290u02300_map01"
-      ],
-      "sprite_files": 96,
-      "strips": {
-        "standby_back": 1,
-        "standby_front": 1,
-        "standby_left": 1,
-        "standby_right": 1,
-        "weapon1_back": 4,
-        "weapon1_front": 4,
-        "weapon1_left": 4,
-        "weapon1_right": 4,
-        "weapon2_back": 4,
-        "weapon2_front": 4,
-        "weapon2_left": 4,
-        "weapon2_right": 4,
-        "weapon3_back": 3,
-        "weapon3_front": 3,
-        "weapon3_left": 3,
-        "weapon3_right": 3,
-        "weapon4_back": 12,
-        "weapon4_front": 12,
-        "weapon4_left": 12,
-        "weapon4_right": 12
-      },
-      "meta": [
-        "g0290u02300_map01.json",
-        "g0290u02300_motion.json"
-      ],
-      "fx_refs": [
-        "ef_mpv_0003_01_vernier",
+        "ef_mpv_0004_01_vernier",
         "ef_mpv_0005_01_vernier"
       ]
     }
   },
   "fx_bundles": [
+    "ef_mpa_1000_000_aura_overon",
+    "ef_mpd_1000_000_aurahit_overon",
+    "ef_mpa_1000_000_aurahit_overon",
+    "ef_mpa_1000_000_beambigsaber_legend",
+    "ef_mpa_1000_000_beambigsaber_overon",
+    "ef_mpa_1000_000_beambuster_overon",
+    "ef_mpd_1000_000_beambuster_overon",
+    "ef_mpd_1000_000_beamrifle_legend",
+    "ef_mpa_1000_000_beamrifle_legend",
+    "ef_mpa_1000_000_beamrifle_overon",
+    "ef_mpd_1000_000_beamrifle_overon",
+    "ef_mpa_1000_000_dobblecrossslash_overon",
+    "ef_mpd_1000_000_dobblecrossslash_overon",
+    "ef_mpa_1000_000_finishbeam_legend",
+    "ef_mpd_1000_000_finishbeam_legend",
+    "ef_mpa_1000_000_funnel01_legend",
+    "ef_mpa_1000_000_funnel02_legend",
+    "ef_mpa_1000_000_funnel02hit_legend",
+    "ef_mpd_1000_000_funnel02hit_legend",
+    "ef_mpd_1000_000_null",
+    "ef_mpa_1000_000_null",
+    "ef_mpa_1000_000_slash_legend_ex1",
+    "ef_mpd_1000_000_slash_legend_ex1",
+    "ef_mpd_1000_000_slash_legend_ex2",
+    "ef_mpa_1000_000_slash_legend_ex2",
+    "ef_mpa_1000_000_slash_legend_ex3",
+    "ef_mpd_1000_000_slash_legend_ex3",
+    "ef_mpa_1000_000_slash_legend_ex4",
+    "ef_mpd_1000_000_slash_legend_ex4",
+    "ef_mpd_1000_000_spark_overon",
+    "ef_mpa_1000_000_spark_overon",
     "ef_mpv_0003_01_vernier",
+    "ef_mpv_0004_01_vernier",
     "ef_mpv_0005_01_vernier"
   ],
   "stats": {
-    "koma_ok": 1551,
-    "koma_skipped_resume": 1542,
-    "koma_total": 1558,
+    "koma_ok": 1553,
+    "koma_skipped_resume": 1545,
+    "koma_total": 1560,
     "fail": [
       {
         "koma_id": "g0800w00900",
@@ -349,7 +367,7 @@
         "reason": "no_bundles"
       }
     ],
-    "fx_files_copied": 2,
-    "elapsed_sec": 206.2
+    "fx_files_copied": 254,
+    "elapsed_sec": 309.4
   }
 }

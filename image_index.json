@@ -73370,7 +73370,11 @@
     "psd_ur_L5_base_hidden.webp",
     "psd_ur_L6_frame_hidden.webp",
     "psd_ur_L7.webp",
-    "psd_ur_L8.webp"
+    "psd_ur_L8.webp",
+    "preview_ssr_units.jpg",
+    "preview_ssr_supp.jpg",
+    "psd_supporter_SSR_ref.png",
+    "psd_supporter_UR_ref.png"
   ],
   "images/UI/holiday 26-27": [
     "0212d22969d79656c1a586cea740acf8f866c862.webp",
@@ -75947,5 +75951,41 @@
     "UI_Common_WeaponIcon_Base_mini.webp",
     "UI_Common_WeaponIcon_EXFrame.webp",
     "UI_Common_WeaponIcon_map.webp"
+  ],
+  "images/support": [
+    "alipayhk_header_icon.png",
+    "alipayhk_qr.png"
+  ],
+  "images/og": [
+    "site-logo.png"
+  ],
+  "images/mock_15_new_design": [
+    "01_char.webp",
+    "01_unit.webp",
+    "02_char.webp",
+    "02_unit.webp",
+    "03_char.webp",
+    "03_unit.webp",
+    "04_char.webp",
+    "04_unit.webp",
+    "astraea_01_char.webp",
+    "astraea_01_unit.webp",
+    "astraea_02_char.webp",
+    "astraea_02_unit.webp",
+    "astraea_03_char.webp",
+    "astraea_03_unit.webp",
+    "astraea_04_char.webp",
+    "astraea_04_unit.webp",
+    "returns_01_char.webp",
+    "returns_01_unit.webp",
+    "returns_02_char.webp",
+    "returns_02_unit.webp",
+    "returns_03_char.webp",
+    "returns_03_unit.webp",
+    "returns_04_char.webp",
+    "returns_04_unit.webp",
+    "supp_otto.webp",
+    "supp_robert.webp",
+    "supp_sherilyn.webp"
   ]
 }

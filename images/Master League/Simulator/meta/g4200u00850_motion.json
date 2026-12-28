@@ -1,0 +1,41 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5038369675663816281
+  },
+  "m_Name": "g4200u00850_motion",
+  "m_Version": 0,
+  "m_Tracks": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2903663135314502831
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6862941220619656017
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5339131042944672943
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1164737725274037073
+    }
+  ],
+  "m_FixedDuration": 0,
+  "m_EditorSettings": {
+    "m_Framerate": 60,
+    "m_ScenePreview": 1
+  },
+  "m_DurationMode": 0,
+  "m_MarkerTrack": {
+    "m_FileID": 0,
+    "m_PathID": -5792066844787827887
+  }
+}

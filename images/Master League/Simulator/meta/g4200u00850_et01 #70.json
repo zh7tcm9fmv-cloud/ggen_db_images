@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4207306855848961093
+  },
+  "m_Name": "g4200u00850_et01",
+  "_callbacks": [
+    {
+      "Enabled": 1,
+      "Frame": 0,
+      "TypeIndex": 1,
+      "Key": "ScreenParticle",
+      "Args": [
+        {
+          "Key": "effect_name",
+          "Value": "ef_mpsc_1000_000_smoke_gselfperfectpack"
+        }
+      ]
+    }
+  ]
+}
